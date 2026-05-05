@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/mint/static/css/main.1d02d1a3.chunk.css",
+    "main.js": "/mint/static/js/main.3f644d62.chunk.js",
+    "main.js.map": "/mint/static/js/main.3f644d62.chunk.js.map",
+    "runtime-main.js": "/mint/static/js/runtime-main.95585e67.js",
+    "runtime-main.js.map": "/mint/static/js/runtime-main.95585e67.js.map",
+    "static/js/2.3cd0bd57.chunk.js": "/mint/static/js/2.3cd0bd57.chunk.js",
+    "static/js/2.3cd0bd57.chunk.js.map": "/mint/static/js/2.3cd0bd57.chunk.js.map",
+    "static/js/3.8dfcd814.chunk.js": "/mint/static/js/3.8dfcd814.chunk.js",
+    "static/js/3.8dfcd814.chunk.js.map": "/mint/static/js/3.8dfcd814.chunk.js.map",
+    "index.html": "/mint/index.html",
+    "static/css/main.1d02d1a3.chunk.css.map": "/mint/static/css/main.1d02d1a3.chunk.css.map",
+    "static/js/2.3cd0bd57.chunk.js.LICENSE.txt": "/mint/static/js/2.3cd0bd57.chunk.js.LICENSE.txt",
+    "static/media/index.css": "/mint/static/media/PressStart2P-Regular.5f45b521.ttf"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.95585e67.js",
+    "static/js/2.3cd0bd57.chunk.js",
+    "static/css/main.1d02d1a3.chunk.css",
+    "static/js/main.3f644d62.chunk.js"
+  ]
+}
